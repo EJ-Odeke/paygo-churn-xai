@@ -13,7 +13,7 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="Customer Churn Prediction",
-    page_icon="ðŸŽ¯",
+    page_icon="🎯",
     layout="wide"
 )
 
@@ -52,7 +52,7 @@ features = config["features"]
 threshold = config["threshold"]
 
 # Page header
-st.title("ðŸŽ¯ Customer Churn Prediction")
+st.title("🎯 Customer Churn Prediction")
 
 st.markdown(
     "Assess individual customer churn risk, understand "
@@ -360,7 +360,7 @@ recommendations = [
 
 if recommendations:
     for action in recommendations:
-        st.write(f"â€¢ {action}")
+        st.write(f"• {action}")
 else:
     st.write("Review the customer profile before selecting an intervention.")
 

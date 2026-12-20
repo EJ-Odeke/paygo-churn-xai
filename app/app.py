@@ -7,7 +7,7 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="PAYGo Churn Intelligence",
-    page_icon="â˜€ï¸",
+    page_icon="☀️",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -54,17 +54,17 @@ segments, importance, performance = load_results()
 
 # Sidebar
 with st.sidebar:
-    st.title("â˜€ï¸ PAYGo Intelligence")
+    st.title("☀️ PAYGo Intelligence")
     st.caption("Explainable AI for Customer Retention")
     st.divider()
 
     st.markdown("**Research Project**")
-    st.write("Capstone II â€“ MAIDS")
+    st.write("Capstone II – MAIDS")
     st.write("Odeke Elijah Faith")
     st.write("Ignite Energy Access Uganda")
 
     st.divider()
-    st.info("Research prototype â€“ pending operational validation.")
+    st.info("Research prototype – pending operational validation.")
 
 # Header
 st.title("PAYGo Churn Intelligence")

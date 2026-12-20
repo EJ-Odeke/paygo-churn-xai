@@ -12,7 +12,7 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="Batch Prediction",
-    page_icon="ðŸ“‚",
+    page_icon="📂",
     layout="wide"
 )
 
@@ -42,7 +42,7 @@ def load_model():
 model, config, explainer = load_model()
 features = config["features"]
 
-st.title("ðŸ“‚ Batch Customer Prediction")
+st.title("📂 Batch Customer Prediction")
 
 st.markdown(
     "Upload customer data to generate churn probabilities, "

@@ -10,7 +10,7 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="Explainable AI Centre",
-    page_icon="ðŸ§ ",
+    page_icon="🧠",
     layout="wide"
 )
 
@@ -37,7 +37,7 @@ plausibility = load_table("table_shap_plausibility.csv")
 imp = imp.sort_values("mean_abs_shap", ascending=False)
 
 # Header
-st.title("ðŸ§  Explainable AI Centre")
+st.title("🧠 Explainable AI Centre")
 
 st.markdown(
     "Understand how XGBoost generates churn predictions "
@@ -71,7 +71,7 @@ c2.metric(
 )
 
 c3.metric(
-    "SHAPâ€“Permutation Agreement",
+    "SHAP–Permutation Agreement",
     f"{correlation.loc['SHAP', 'Permutation']:.3f}"
 )
 
@@ -461,12 +461,12 @@ with tabs[5]:
     )
 
     c2.metric(
-        "SHAPâ€“LR Direction Agreement",
+        "SHAP–LR Direction Agreement",
         f"{(judged['SHAP'] == judged['LR']).sum()}/{len(judged)}"
     )
 
     c3.metric(
-        "SHAPâ€“EDA Direction Agreement",
+        "SHAP–EDA Direction Agreement",
         f"{(judged['SHAP'] == judged['EDA']).sum()}/{len(judged)}"
     )
 

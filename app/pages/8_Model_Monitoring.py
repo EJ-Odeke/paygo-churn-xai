@@ -20,7 +20,7 @@ from sklearn.metrics import (
 
 st.set_page_config(
     page_title="Model Monitoring",
-    page_icon="ðŸ“¡",
+    page_icon="📡",
     layout="wide"
 )
 
@@ -170,7 +170,7 @@ def assign_segments(probabilities):
 
 
 # Header
-st.title("ðŸ“¡ Model Monitoring Centre")
+st.title("📡 Model Monitoring Centre")
 
 st.markdown(
     "Monitor data quality, population changes, prediction "
@@ -726,7 +726,7 @@ with tabs[2]:
 
     # Basic domain validation
     checks = {
-        "Age outside 18â€“100": (
+        "Age outside 18–100": (
             (current_X["age"] < 18)
             | (current_X["age"] > 100)
         ).sum(),

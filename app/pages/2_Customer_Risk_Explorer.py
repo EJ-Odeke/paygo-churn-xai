@@ -11,7 +11,7 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="Customer Risk Explorer",
-    page_icon="ðŸ”",
+    page_icon="🔍",
     layout="wide"
 )
 
@@ -72,7 +72,7 @@ def score_population(_model, config):
 df = score_population(model, config)
 
 # Header
-st.title("ðŸ” Customer Risk Explorer")
+st.title("🔍 Customer Risk Explorer")
 
 st.markdown(
     "Explore customer churn probabilities, identify vulnerable "

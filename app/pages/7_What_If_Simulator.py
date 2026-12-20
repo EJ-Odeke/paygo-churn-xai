@@ -13,7 +13,7 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="What-If Simulator",
-    page_icon="ðŸ”¬",
+    page_icon="🔬",
     layout="wide"
 )
 
@@ -92,7 +92,7 @@ def get_shap(X):
 
 
 # Header
-st.title("ðŸ”¬ What-If Scenario Simulator")
+st.title("🔬 What-If Scenario Simulator")
 
 st.markdown(
     "Explore how hypothetical changes in customer "

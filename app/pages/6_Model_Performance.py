@@ -10,7 +10,7 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="Model Performance",
-    page_icon="ðŸ“Š",
+    page_icon="📊",
     layout="wide"
 )
 
@@ -50,7 +50,7 @@ def show_figure(filename, caption=None):
 performance = load_table("table_test_results.csv")
 
 # Header
-st.title("ðŸ“Š Model Performance Centre")
+st.title("📊 Model Performance Centre")
 
 st.markdown(
     "Evaluate predictive accuracy, discrimination, "

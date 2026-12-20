@@ -9,7 +9,7 @@ from branding import apply_branding
 
 st.set_page_config(
     page_title="Research Documentation",
-    page_icon="ðŸ“š",
+    page_icon="📚",
     layout="wide"
 )
 
@@ -31,7 +31,7 @@ with open(
 # HEADER
 # ==========================================================
 
-st.title("ðŸ“š Research Documentation Centre")
+st.title("📚 Research Documentation Centre")
 
 st.caption(
     "Academic Research | Methodology | System Architecture "
@@ -49,7 +49,7 @@ st.markdown("""
 **Registration Number:** JAN26/MAIDS/0789U  
 **Programme:** Master's in Artificial Intelligence and Data Science  
 **University:** Universal Technology and Management University (UTAMU)  
-**Course:** CAI 8103 â€” Capstone II  
+**Course:** CAI 8103 — Capstone II  
 **Year:** 2026
 """)
 
@@ -483,42 +483,42 @@ with tabs[2]:
 
     st.code("""
 paygo-churn-intelligence/
-â”‚
-â”œâ”€â”€ app.py
-â”œâ”€â”€ branding.py
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ README.md
-â”œâ”€â”€ .gitignore
-â”‚
-â”œâ”€â”€ .streamlit/
-â”‚   â””â”€â”€ config.toml
-â”‚
-â”œâ”€â”€ pages/
-â”‚   â”œâ”€â”€ 1_Customer_Prediction.py
-â”‚   â”œâ”€â”€ 2_Customer_Risk_Explorer.py
-â”‚   â”œâ”€â”€ 3_Retention_Command_Centre.py
-â”‚   â”œâ”€â”€ 4_Explainable_AI_Centre.py
-â”‚   â”œâ”€â”€ 5_Batch_Prediction.py
-â”‚   â”œâ”€â”€ 6_Model_Performance.py
-â”‚   â”œâ”€â”€ 7_What_If_Simulator.py
-â”‚   â”œâ”€â”€ 8_Model_Monitoring.py
-â”‚   â””â”€â”€ 9_Research_Documentation.py
-â”‚
-â”œâ”€â”€ models/
-â”‚   â”œâ”€â”€ model_xgboost_evaluated.joblib
-â”‚   â”œâ”€â”€ model_xgboost_deployment.joblib
-â”‚   â””â”€â”€ model_config.json
-â”‚
-â”œâ”€â”€ data/
-â”‚   â””â”€â”€ model_data.csv
-â”‚
-â”œâ”€â”€ results/
-â”‚   â”œâ”€â”€ model_card.txt
-â”‚   â””â”€â”€ Research result tables
-â”‚
-â””â”€â”€ assets/
-    â”œâ”€â”€ ignite_logo.png
-    â””â”€â”€ Research visualisations
+│
+├── app.py
+├── branding.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+│
+├── .streamlit/
+│   └── config.toml
+│
+├── pages/
+│   ├── 1_Customer_Prediction.py
+│   ├── 2_Customer_Risk_Explorer.py
+│   ├── 3_Retention_Command_Centre.py
+│   ├── 4_Explainable_AI_Centre.py
+│   ├── 5_Batch_Prediction.py
+│   ├── 6_Model_Performance.py
+│   ├── 7_What_If_Simulator.py
+│   ├── 8_Model_Monitoring.py
+│   └── 9_Research_Documentation.py
+│
+├── models/
+│   ├── model_xgboost_evaluated.joblib
+│   ├── model_xgboost_deployment.joblib
+│   └── model_config.json
+│
+├── data/
+│   └── model_data.csv
+│
+├── results/
+│   ├── model_card.txt
+│   └── Research result tables
+│
+└── assets/
+    ├── ignite_logo.png
+    └── Research visualisations
     """, language="text")
 
 
@@ -1334,7 +1334,7 @@ with tabs[7]:
     Vickers, A. J., & Elkin, E. B. (2006).
     Decision curve analysis: A novel method for evaluating
     prediction models.
-    Medical Decision Making, 26(6), 565â€“574.
+    Medical Decision Making, 26(6), 565–574.
 
     [View publication](https://doi.org/10.1177/0272989X06295361)
     """)
@@ -1394,7 +1394,7 @@ st.markdown("""
         <br>
         Master's in Artificial Intelligence and Data Science
         <br>
-        Capstone II â€” 2026
+        Capstone II — 2026
     </p>
 
     <p style="color:#F58220;font-size:12px;">

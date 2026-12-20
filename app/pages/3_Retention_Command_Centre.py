@@ -11,7 +11,7 @@ from pathlib import Path
 
 st.set_page_config(
     page_title="Retention Command Centre",
-    page_icon="ðŸŽ¯",
+    page_icon="🎯",
     layout="wide"
 )
 
