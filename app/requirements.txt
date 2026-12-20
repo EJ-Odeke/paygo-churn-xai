@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+plotly
+matplotlib
+seaborn
+joblib
+scikit-learn==1.9.0
+xgboost==3.4.1
+shap==0.53.0
+scipy
