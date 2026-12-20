@@ -1,0 +1,8 @@
+{
+  "Logistic Regression": 0.49,
+  "Decision Tree": 0.44,
+  "Random Forest": 0.47,
+  "HistGradientBoosting": 0.43,
+  "XGBoost": 0.45,
+  "Rule: repayment rate": 0.4
+}

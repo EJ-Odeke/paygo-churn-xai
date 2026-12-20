@@ -1,0 +1,38 @@
+{
+  "features": [
+    "repayment_rate",
+    "contract_value",
+    "n_contracts",
+    "tenure",
+    "payment_3m",
+    "avg_payment_3m",
+    "volatility_3m",
+    "payment_frequency",
+    "age",
+    "gender_male",
+    "contact_intensity",
+    "outbound_calls",
+    "outbound_share",
+    "unanswered_calls",
+    "received_calls",
+    "ivr_calls",
+    "csat_calls",
+    "service_issue_rate",
+    "repossession_tickets"
+  ],
+  "threshold": 0.45,
+  "segments": {
+    "low": 0.3,
+    "high": 0.8
+  },
+  "seed": 42,
+  "best_params": {
+    "model__colsample_bytree": 0.9315517129377968,
+    "model__learning_rate": 0.09726173775585811,
+    "model__max_depth": 3,
+    "model__min_child_weight": 1,
+    "model__n_estimators": 247,
+    "model__reg_lambda": 2.1686821348921987,
+    "model__subsample": 0.8675365010654429
+  }
+}

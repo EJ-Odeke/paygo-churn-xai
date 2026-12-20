@@ -1,0 +1,33 @@
+{
+  "Logistic Regression": {
+    "model__C": 10
+  },
+  "Decision Tree": {
+    "model__criterion": "gini",
+    "model__max_depth": 6,
+    "model__min_samples_leaf": 50
+  },
+  "Random Forest": {
+    "model__max_depth": 16,
+    "model__max_features": "sqrt",
+    "model__min_samples_leaf": 7,
+    "model__n_estimators": 321
+  },
+  "HistGradientBoosting": {
+    "model__l2_regularization": 1.984423118582435,
+    "model__learning_rate": 0.13114667173298897,
+    "model__max_depth": 3,
+    "model__max_iter": 121,
+    "model__max_leaf_nodes": 58,
+    "model__min_samples_leaf": 98
+  },
+  "XGBoost": {
+    "model__colsample_bytree": 0.9315517129377968,
+    "model__learning_rate": 0.09726173775585811,
+    "model__max_depth": 3,
+    "model__min_child_weight": 1,
+    "model__n_estimators": 247,
+    "model__reg_lambda": 2.1686821348921987,
+    "model__subsample": 0.8675365010654429
+  }
+}

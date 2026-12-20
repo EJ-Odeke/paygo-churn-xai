@@ -1,0 +1,11 @@
+refit,cosine,spearman,top3_same,top1
+1,0.9990107,0.9609022556390976,True,contact_intensity
+2,0.99897665,0.9368421052631578,True,contact_intensity
+3,0.99915016,0.8781954887218045,True,contact_intensity
+4,0.99863124,0.918796992481203,True,contact_intensity
+5,0.99908185,0.9729323308270676,True,contact_intensity
+6,0.9985841,0.8812030075187969,True,contact_intensity
+7,0.9991213,0.9473684210526315,True,contact_intensity
+8,0.9985055,0.9488721804511278,True,contact_intensity
+9,0.9980114,0.9413533834586465,True,contact_intensity
+10,0.9996582,0.9353383458646616,True,contact_intensity

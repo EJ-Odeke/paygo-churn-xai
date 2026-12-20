@@ -1,0 +1,53 @@
+
+MODEL CARD – PAYGo CUSTOMER CHURN PREDICTION
+===========================================
+
+Model: Tuned XGBoost classifier
+Purpose: Customer churn risk assessment and retention prioritisation
+Status: Research model; deployment candidate
+Dataset: 25,278 customers
+Churn prevalence: 59.1%
+Predictors: 19
+Classification threshold: 0.45
+
+VALIDATION
+- Stratified 80/20 train-test split
+- Five-fold cross-validation
+- Onboarding cohort validation
+- Sensitivity and subgroup analysis
+
+TEST PERFORMANCE
+Accuracy:  0.860
+Precision: 0.895
+Recall:    0.864
+F1-score:  0.879
+ROC-AUC:   0.931
+PR-AUC:    0.955
+Brier:     0.102
+Cohort ROC-AUC: 0.915
+
+EXPLAINABILITY
+TreeSHAP evaluated for agreement, faithfulness,
+stability, compactness and plausibility.
+
+LIMITATIONS
+- Reduced recall among highly engaged customers.
+- Temporal validity of call and ticket features unconfirmed.
+- Feature selection informed by full-dataset exploration.
+- Cohort validation is not prospective temporal validation.
+- Subgroup performance does not establish fairness.
+- Single-company dataset limits generalisability.
+- Deployment refit requires independent validation.
+- Retention effectiveness requires intervention testing.
+
+MONITORING
+Monitor data drift, calibration, subgroup performance
+and intervention outcomes before operational adoption.
+
+SOFTWARE
+Python: 3.14.6
+Scikit-learn: 1.9.0
+XGBoost: 3.4.1
+SHAP: 0.53.0
+
+Created: 2026-12-16

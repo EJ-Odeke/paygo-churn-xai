@@ -1,0 +1,11 @@
+/data/
+solar_data*
+final_data*
+*.xlsx
+X_test_transformed.csv
+__pycache__/
+*.pyc
+*.bak
+.ipynb_checkpoints/
+.venv/
+.env

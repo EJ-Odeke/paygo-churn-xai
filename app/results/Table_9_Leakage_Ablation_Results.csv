@@ -1,0 +1,4 @@
+Feature set,Features,Accuracy,Precision,Recall,F1,ROC-AUC,ROC-AUC Change
+Full model,41,0.8519,0.897,0.8326,0.8636,0.9257,0.0
+A1: No recent-payment-window features,28,0.8453,0.887,0.8313,0.8582,0.9217,-0.004
+A2: A1 + No repossession/escalation,26,0.8369,0.8796,0.8229,0.8503,0.9144,-0.0113
